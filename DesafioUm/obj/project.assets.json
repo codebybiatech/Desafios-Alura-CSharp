@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Desafios-Alura-C#\\DesafioUm\\AtividadeUm.csproj",
+      "projectUniqueName": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioUm\\AtividadeUm.csproj",
       "projectName": "AtividadeUm",
-      "projectPath": "C:\\Desafios-Alura-C#\\DesafioUm\\AtividadeUm.csproj",
+      "projectPath": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioUm\\AtividadeUm.csproj",
       "packagesPath": "C:\\Users\\beatriz.belo\\.nuget\\packages\\",
-      "outputPath": "C:\\Desafios-Alura-C#\\DesafioUm\\obj\\",
+      "outputPath": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioUm\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
