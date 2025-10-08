@@ -42,6 +42,18 @@ O código principal apenas exibe o menu, lê a opção e executa o método `Exec
 
 ---
 
+# Desafio 4 – Integração com API e LINQ 🎯
+
+No **Desafio 4**, aprendi a **integrar C# com APIs externas** e manipular dados de forma eficiente e prática.
+
+- **Requisições HTTP** para consumir dados JSON de APIs externas.  
+- **Desserialização** para transformar JSON em objetos C#.  
+- **LINQ** para filtrar, selecionar e organizar dados.  
+- **Geração de arquivos** `.json` e `.txt` com dados processados.  
+- **Mapeamento de dados da API** para propriedades dos objetos.
+
+---
+
 ## Aprendizados Gerais
 
 * Diferença entre **código procedural** (Desafio 1) e **orientado a objetos** (Desafio 2), entendendo **herança, polimorfismo e encapsulamento**.
@@ -51,6 +63,7 @@ O código principal apenas exibe o menu, lê a opção e executa o método `Exec
 * Uso de **interpolação de strings**, **validação de entrada do usuário** e **tratamento de erros**.
 * Compreensão do ciclo de execução: **entrada → escolha → ação → retorno ao menu**.
 * Melhoria da **legibilidade**, **escalabilidade** e **organização** do projeto, preparando a base para sistemas mais complexos.
+## 🚀 Resultado
 
 ---
 
