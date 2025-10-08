@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|c:\\users\\beatriz.belo\\documents\\github\\desafios-alura-csharp\\desafioapi-4\\desafioapi-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|solutionrelative:desafioapi-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|c:\\users\\beatriz.belo\\documents\\github\\desafios-alura-csharp\\desafioapi-4\\desafioapi-4\\filtros\\linqfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|solutionrelative:desafioapi-4\\filtros\\linqfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|c:\\users\\beatriz.belo\\documents\\github\\desafios-alura-csharp\\desafioapi-4\\desafioapi-4\\modelos\\musica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|solutionrelative:desafioapi-4\\modelos\\musica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|c:\\users\\beatriz.belo\\documents\\github\\desafios-alura-csharp\\desafioapi-4\\desafioapi-4\\modelos\\musicaspreferidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|solutionrelative:desafioapi-4\\modelos\\musicaspreferidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|c:\\users\\beatriz.belo\\documents\\github\\desafios-alura-csharp\\desafioapi-4\\desafioapi-4\\filtros\\linqorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CA2C31-2F75-42A7-A937-E2E8FFFA35A8}|DesafioApi-4\\DesafioApi-4.csproj|solutionrelative:desafioapi-4\\filtros\\linqorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MusicasPreferidas.cs",
+              "DocumentMoniker": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Modelos\\MusicasPreferidas.cs",
+              "RelativeDocumentMoniker": "DesafioApi-4\\Modelos\\MusicasPreferidas.cs",
+              "ToolTip": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Modelos\\MusicasPreferidas.cs",
+              "RelativeToolTip": "DesafioApi-4\\Modelos\\MusicasPreferidas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T17:20:26.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinqFilter.cs",
+              "DocumentMoniker": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Filtros\\LinqFilter.cs",
+              "RelativeDocumentMoniker": "DesafioApi-4\\Filtros\\LinqFilter.cs",
+              "ToolTip": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Filtros\\LinqFilter.cs",
+              "RelativeToolTip": "DesafioApi-4\\Filtros\\LinqFilter.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:41:14.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LinqOrder.cs",
+              "DocumentMoniker": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Filtros\\LinqOrder.cs",
+              "RelativeDocumentMoniker": "DesafioApi-4\\Filtros\\LinqOrder.cs",
+              "ToolTip": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Filtros\\LinqOrder.cs",
+              "RelativeToolTip": "DesafioApi-4\\Filtros\\LinqOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:13:26.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Program.cs",
+              "RelativeDocumentMoniker": "DesafioApi-4\\Program.cs",
+              "ToolTip": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Program.cs",
+              "RelativeToolTip": "DesafioApi-4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:07:08.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Musica.cs",
+              "DocumentMoniker": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Modelos\\Musica.cs",
+              "RelativeDocumentMoniker": "DesafioApi-4\\Modelos\\Musica.cs",
+              "ToolTip": "C:\\Users\\beatriz.belo\\Documents\\GitHub\\Desafios-Alura-CSharp\\DesafioApi-4\\DesafioApi-4\\Modelos\\Musica.cs",
+              "RelativeToolTip": "DesafioApi-4\\Modelos\\Musica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:40:53.276Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

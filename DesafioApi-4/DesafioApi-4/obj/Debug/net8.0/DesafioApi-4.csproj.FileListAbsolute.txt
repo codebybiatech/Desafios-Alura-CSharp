@@ -1,0 +1,15 @@
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\bin\Debug\net8.0\DesafioApi-4.exe
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\bin\Debug\net8.0\DesafioApi-4.deps.json
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\bin\Debug\net8.0\DesafioApi-4.runtimeconfig.json
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\bin\Debug\net8.0\DesafioApi-4.dll
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\bin\Debug\net8.0\DesafioApi-4.pdb
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.AssemblyInfoInputs.cache
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.AssemblyInfo.cs
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.csproj.CoreCompileInputs.cache
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.sourcelink.json
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.dll
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\refint\DesafioApi-4.dll
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.pdb
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\DesafioApi-4.genruntimeconfig.cache
+C:\Users\beatriz.belo\Documents\GitHub\Desafios-Alura-CSharp\DesafioApi-4\DesafioApi-4\obj\Debug\net8.0\ref\DesafioApi-4.dll

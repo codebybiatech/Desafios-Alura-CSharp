@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AtividadeUm")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02ebbe01262ddd76625b6c26b5b160d9a517e78b")]
 [assembly: System.Reflection.AssemblyProductAttribute("AtividadeUm")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AtividadeUm")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
